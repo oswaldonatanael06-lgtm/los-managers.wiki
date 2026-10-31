@@ -7,7 +7,10 @@ Welcome to the los-managers wiki!
 
 [HU-25.pdf](https://github.com/user-attachments/files/34208873/HU-25.pdf)
 
-[Sprints.pdf](https://github.com/user-atta
+[Tabla_kanban.pdf](https://github.com/user-attachments/files/34209084/Tabla_kanban.pdf)
 
-[Tabla_kanban.pdf](https://github.com/user-attachments/files/34209031/Tabla_kanban.pdf)
-chments/files/34208888/Sprints.pdf)
+[Sprints.pdf](https://github.com/user-attachments/files/34209073/Sprints.pdf)
+
+
+
+
